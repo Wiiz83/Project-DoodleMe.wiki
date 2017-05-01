@@ -1,13 +1,14 @@
 - node.js ne garde pas de données dans sa mémoire (seule la bd gère les données)
 
-- POST : /users/ Ajout d'un utilisateur 
-- GET  : /users/ : tous les utilisateurs , /user/{id} : 1 utilisateur  
-- PUT  : /users/{id} : modification d'un utilisateur
-- DELETE : /users/{id} : supprimer un utilisateur
+- Requêtes: 
+  POST : /users/ Ajout d'un utilisateur 
+  GET  : /users/ : tous les utilisateurs , /user/{id} : 1 utilisateur  
+  PUT  : /users/{id} : modification d'un utilisateur
+  DELETE : /users/{id} : supprimer un utilisateur
 
 - Codes retour en cas d'erreur :  
- * 404 : l'élément n'est pas dans la base de données
- * 500 : erreur interne au serveur (impossible de se connecter à la bd,opération de màj impossible ..)
- * 400 : bad request (le client a mal formaté sa requête )
+   404 : l'élément n'est pas dans la base de données
+   500 : erreur interne au serveur (impossible de se connecter à la bd,opération de màj impossible ..)
+   400 : bad request (le client a mal formaté sa requête )
 
 
