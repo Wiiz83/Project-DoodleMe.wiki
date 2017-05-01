@@ -1,6 +1,8 @@
 - node.js ne garde pas de données dans sa mémoire (seule la bd gère les données)
 
+
 - Requêtes: 
+
   POST : /users/ Ajout d'un utilisateur 
 
   GET  : /users/ : tous les utilisateurs , /user/{id} : 1 utilisateur  
@@ -8,6 +10,7 @@
   PUT  : /users/{id} : modification d'un utilisateur
 
   DELETE : /users/{id} : supprimer un utilisateur
+
 
 
 - Codes retour en cas d'erreur :  
