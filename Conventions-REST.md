@@ -21,4 +21,6 @@
 
    400 : bad request (le client a mal formaté sa requête )
 
+Le format de retour est JSON
+
 
