@@ -1,0 +1,2 @@
+Les tests avec Postman doivent être enregistrés et commités pour que le développeur de l'interface aie une idée de l'utilisation de l'API : 
+ ![](https://scontent.ftun2-1.fna.fbcdn.net/v/t34.0-12/18217284_1379036358854659_1223709971_n.png?oh=b9ba6d3257f1c254392160c5829f86f8&oe=59087D20)
