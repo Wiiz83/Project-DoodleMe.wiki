@@ -4,7 +4,8 @@
 
 [Tests Postman](https://github.com/Wiiz83/DoodleMe/wiki/Tests-REST )
 
-Architecture générale : 
+
+**Architecture générale : **
 
 -/doodleme/
 
@@ -16,4 +17,4 @@ Architecture générale :
 
 --/public/
 
----------/index.html, angular, css, images, etc..  : Fichiers que node.js va servir statiquement au navigateur web
+--/public/index.html, angular, css, images, etc..  : Fichiers que node.js va servir statiquement au navigateur web
