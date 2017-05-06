@@ -17,6 +17,8 @@
 
    404 : l'élément n'est pas dans la base de données
 
+   401 : Unauthorized (mauvais mot de passe ou page inaccessible) 
+
    500 : erreur interne au serveur (impossible de se connecter à la bd,opération de màj impossible ..)
 
    400 : bad request (le client a mal formaté sa requête )
