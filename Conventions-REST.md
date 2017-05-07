@@ -15,13 +15,18 @@
 
 - Codes retour en cas d'erreur :  
 
-   404 : l'élément n'est pas dans la base de données
+   Si il y a une erreur : res.status(CODE_RETOUR).send({"status": "error", "description": "DESCRIPTION_ERREUR"});
 
-   401 : Unauthorized (mauvais mot de passe ou page inaccessible) 
+       404 : l'élément n'est pas dans la base de données
 
-   500 : erreur interne au serveur (impossible de se connecter à la bd,opération de màj impossible ..)
+       401 : Unauthorized (mauvais mot de passe ou page inaccessible) 
 
-   400 : bad request (le client a mal formaté sa requête )
+       500 : erreur interne au serveur (impossible de se connecter à la bd,opération de màj impossible ..)
+
+       400 : bad request (le client a mal formaté sa requête )
+
+   Si tout se passe bien : res.status(200).send({"status": "success"});
+
 
 **Le format de retour est JSON (pas de html)**
 
