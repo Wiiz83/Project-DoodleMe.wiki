@@ -25,7 +25,7 @@ Si il y a une erreur : res.status(CODE).send({status: "ERREUR", description: "DE
 
        400 : bad request (le client a mal formaté sa requête )
 
-Si tout se passe bien : res.send({ "status": "SUCCES"});
+Si tout se passe bien : res.send({ status: "SUCCES"});
 
 
 **Le format de retour est JSON (pas de html)**
