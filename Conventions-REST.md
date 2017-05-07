@@ -15,7 +15,7 @@
 
 - Codes retour en cas d'erreur :  
 
-Si il y a une erreur : res.status(CODE).send({status: "ERREUR", description: "DESCRIPTION."});
+Si il y a une erreur : res.status(CODE).send({status: "Erreur", description: "DESCRIPTION."});
 
        404 : l'élément n'est pas dans la base de données
 
@@ -25,7 +25,7 @@ Si il y a une erreur : res.status(CODE).send({status: "ERREUR", description: "DE
 
        400 : bad request (le client a mal formaté sa requête )
 
-Si tout se passe bien : res.send({ status: "SUCCES"});
+Si tout se passe bien : res.send({ status: "Succès"}); (200 OK)
 
 
 **Le format de retour est JSON (pas de html)**
